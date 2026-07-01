@@ -1,0 +1,12 @@
+July 1 558pm,
+
+this session:
+Defined tight MVP scope for StrandBook
+Created PRD.md and ROADMAP.md
+Initialized Next.js project + shadcn/ui (chose Radix + Sera preset)
+Worked through Git remote and credential issues
+
+next session:
+ Create GitHub Project board (Kanban)
+Turn roadmap into GitHub Issues (start with Phase 0 + early Phase 1)
+Begin Prisma setup (schema, migration, seed)
